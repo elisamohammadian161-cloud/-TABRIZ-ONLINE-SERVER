@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: tabriz-online-server
+    runtime: python
+    plan: free
+    region: frankfurt
+    buildCommand: "echo 'No extra Python packages required'"
+    startCommand: "python tabriz_online_server.py"
+    healthCheckPath: /health
